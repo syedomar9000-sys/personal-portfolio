@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Omar Maqsood | Portfolio</title>
+    <meta name="description" content="Projects by Syed Omar Maqsood: AI agents, RAG applications, Python backends and full-stack products.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="#home" class="logo"><span class="logo-mark" aria-hidden="true">OM</span> Omar.dev</a>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="wrap">
+        <section id="home" class="hero" aria-labelledby="intro-title">
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> AI ENGINEERING PORTFOLIO</p>
+                <h1 id="intro-title">Syed Omar<br>Maqsood<span class="accent">.</span></h1>
+                <p class="hero-role">AI Engineer <span>·</span> Python Backend Developer</p>
+                <p class="subtitle">I build tool-enabled AI assistants, document Q&A systems, and the backend and web interfaces that make them usable.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore Projects <span aria-hidden="true">↓</span></a>
+                    <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+                </div>
+            </div>
+            <figure class="hero-preview">
+                <a href="#vulntriage">
+                    <img src="project-images/vulntriage-running.png" alt="VulnTriage dashboard after a real local scan on a synthetic repository" width="1280" height="900">
+                    <figcaption><span><strong>VulnTriage Agent</strong><small>Local scan on sample code</small></span><span class="preview-arrow" aria-hidden="true">↗</span></figcaption>
+                </a>
+            </figure>
+        </section>
+        <section class="focus-strip" aria-label="Technical focus">
+            <div><strong>AI agents</strong><span>Tool calling and workflow orchestration</span></div>
+            <div><strong>Retrieval systems</strong><span>Embeddings, vector search and document Q&A</span></div>
+            <div><strong>Backend engineering</strong><span>Python APIs and full-stack integrations</span></div>
+        </section>
+
+        <section id="projects" class="projects" aria-labelledby="projects-title">
+            <h2 class="section-title" id="projects-title">Selected Work</h2>
+            <p class="section-subtitle">Start with these four. Each card explains what the app does and what was verified.</p>
+            <div class="project-grid featured-grid">
+        <article class="project-card glass-card" id="vulntriage">
+            <img class="project-cover" loading="lazy" width="1280" height="1212" src="project-images/vulntriage-running.png" alt="Actual local scan · synthetic repository, AI off">
+            <div class="capture-label">Actual local scan · synthetic repository, AI off</div>
+            <div class="project-content">
+                <span class="project-status status-ready">Demo ready · static scanner</span>
+                <h3>VulnTriage Agent</h3>
+                <p>A local code-security dashboard that turns static findings into a reviewable report.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
+                <details><summary>Project details</summary><p>Scan a repository, inspect flagged lines and evidence, then review and export supported patches. Python has deeper analysis; JavaScript, TypeScript, C# and C++ have narrower checks. The live local AI pass is off.</p><figure class="project-demo"><a href="project-images/vulntriage-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/vulntriage-running.png" loading="lazy" alt="Actual local scan · synthetic repository, AI off" width="1280" height="1212"></a><figcaption>Actual local scan · synthetic repository, AI off</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/VulnTriage-Agent" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="customer-support">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/customer-support-demo.png" alt="Running support UI · simulated reply and fictional order">
+            <div class="capture-label">Running support UI · simulated reply and fictional order</div>
+            <div class="project-content">
+                <span class="project-status status-built">Core built · hosted chat unverified</span>
+                <h3>AI Customer Support Platform</h3>
+                <p>A customer-support workspace combining company-document search with order tools.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span></div>
+                <details><summary>Project details</summary><p>The backend retrieves support context and routes order lookup, refund and cancellation requests to separate tools. The frontend build and a synthetic order lookup passed. Live AI, real order changes and deployment were not tested.</p><figure class="project-demo"><a href="project-images/customer-support-demo.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/customer-support-demo.png" loading="lazy" alt="Running support UI · simulated reply and fictional order" width="1280" height="780"></a><figcaption>Running support UI · simulated reply and fictional order</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/AI-Powered-Customer-Support-Platform" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="fresha">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/fresha-demo.png" alt="Running BookIt UI · local landing page">
+            <div class="capture-label">Running BookIt UI · local landing page</div>
+            <div class="project-content">
+                <span class="project-status status-ready">Demo ready · local booking</span>
+                <h3>BookIt · Service Booking</h3>
+                <p>A booking marketplace for businesses, staff, services and appointments.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Django REST</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">SQLite</span></div>
+                <details><summary>Project details</summary><p>A local test created staff availability, showed open slots and saved a customer booking in a disposable database. The front end builds. Payment and notification services were not verified live.</p><figure class="project-demo"><a href="project-images/fresha-demo.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/fresha-demo.png" loading="lazy" alt="Running BookIt UI · local landing page" width="1280" height="780"></a><figcaption>Running BookIt UI · local landing page</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/fresha" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="pdf-chat">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/pdf-chat-running.png" alt="Running PDF upload UI · local preview">
+            <div class="capture-label">Running PDF upload UI · local preview</div>
+            <div class="project-content">
+                <span class="project-status status-built">Core tested · model mocked</span>
+                <h3>PDF Question Answering</h3>
+                <p>Upload a PDF, ask a question and see the source text used to answer.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">ChromaDB</span><span class="tag">Embeddings</span></div>
+                <details><summary>Project details</summary><p>The web version extracts PDF text, embeds chunks, keeps each upload in a separate collection and returns retrieved passages. Upload and retrieval passed locally with a synthetic PDF; the answer model was mocked.</p><figure class="project-demo"><a href="project-images/pdf-chat-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/pdf-chat-running.png" loading="lazy" alt="Running PDF upload UI · local preview" width="1280" height="780"></a><figcaption>Running PDF upload UI · local preview</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/PDF-Question-Answering" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+            </div>
+            <h2 class="section-title more-heading">More Projects</h2>
+            <p class="section-subtitle">More apps and experiments, with team work and open-source exploration clearly distinguished.</p>
+            <div class="project-grid">
+        <article class="project-card glass-card" id="research">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/research-running.png" alt="Running Web Research Assistant UI · local preview">
+            <div class="capture-label">Running Web Research Assistant UI · local preview</div>
+            <div class="project-content">
+                <span class="project-status status-built">Core tested · services mocked</span>
+                <h3>AI Web Research Assistant</h3>
+                <p>A research interface that returns an answer together with links to its sources.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Next.js</span><span class="tag">FastAPI</span><span class="tag">Tavily</span><span class="tag">Groq</span></div>
+                <details><summary>Project details</summary><p>The backend collects search results, builds context and returns structured citations. The answer and citation path passed with simulated search and model responses.</p><figure class="project-demo"><a href="project-images/research-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/research-running.png" loading="lazy" alt="Running Web Research Assistant UI · local preview" width="1280" height="780"></a><figcaption>Running Web Research Assistant UI · local preview</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/AI-Summary-Assistant-project" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="eyesmarty">
+            <img class="project-cover" loading="lazy" src="project-images/eyesmarty.svg" width="670" height="320" alt="EyeSmarty workflow illustration">
+            <div class="capture-label">Workflow illustration · team project</div>
+            <div class="project-content">
+                <span class="project-status status-built">Team project · mocked tests</span>
+                <h3>EyeSmarty Chatbot</h3>
+                <p>A conversational interface for authorized users of the EyeSmarty product.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Tool calling</span></div>
+                <details><summary>Project details</summary><p>The chatbot connects user requests to existing product workflows, with session handling and fallback behavior when a service returns partial data. Local mocked backend tests passed. No company or customer data is shown here.</p></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="assistant">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/assistant-running.png" alt="Running Personal AI Assistant UI · no live account connected">
+            <div class="capture-label">Running Personal AI Assistant UI · no live account connected</div>
+            <div class="project-content">
+                <span class="project-status status-built">Built · integrations unverified</span>
+                <h3>Personal AI Assistant</h3>
+                <p>A conversational assistant with calculation, web research and email tools.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">React</span><span class="tag">Gmail</span></div>
+                <details><summary>Project details</summary><p>The main portfolio copy includes a browser interface for chat and thread history. The backend matches Project 1. Gmail and live search were not exercised for this portfolio.</p><figure class="project-demo"><a href="project-images/assistant-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/assistant-running.png" loading="lazy" alt="Running Personal AI Assistant UI · no live account connected" width="1280" height="780"></a><figcaption>Running Personal AI Assistant UI · no live account connected</figcaption></figure></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="medbook">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/medbook-running.png" alt="Running MedBook UI · example figures, not verified usage">
+            <div class="capture-label">Running MedBook UI · example figures, not verified usage</div>
+            <div class="project-content">
+                <span class="project-status status-built">Built · local setup pending</span>
+                <h3>MedBook Platform</h3>
+                <p>A doctor appointment platform with patient and clinician workflows.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Django</span><span class="tag">Next.js</span><span class="tag">WebSockets</span></div>
+                <details><summary>Project details</summary><p>The code includes account roles, clinician search, availability and appointment management, plus WebSocket notification wiring. A missing local dependency blocked a fresh runtime check.</p><figure class="project-demo"><a href="project-images/medbook-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/medbook-running.png" loading="lazy" alt="Running MedBook UI · example figures, not verified usage" width="1280" height="780"></a><figcaption>Running MedBook UI · example figures, not verified usage</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/doctor-appointment-booking" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="job">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/job-running.png" alt="Running Job Details Extractor UI · local preview">
+            <div class="capture-label">Running Job Details Extractor UI · local preview</div>
+            <div class="project-content">
+                <span class="project-status status-built">Core tested · model mocked</span>
+                <h3>Job Description Formatter</h3>
+                <p>Turns pasted job descriptions into structured role information.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Next.js</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span></div>
+                <details><summary>Project details</summary><p>The API extracts job title, location, work type, qualifications and skills in a defined schema. The extraction route passed with a simulated model response.</p><figure class="project-demo"><a href="project-images/job-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/job-running.png" loading="lazy" alt="Running Job Details Extractor UI · local preview" width="1280" height="780"></a><figcaption>Running Job Details Extractor UI · local preview</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/syedomar9000-sys/Job-Description-Formatter" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        <article class="project-card glass-card" id="pdf-prototype">
+            <img class="project-cover" loading="lazy" width="1280" height="690" src="project-images/pdf-prototype-running.png" alt="Actual local CLI output · synthetic PDF, simulated model">
+            <div class="capture-label">Actual local CLI output · synthetic PDF, simulated model</div>
+            <div class="project-content">
+                <span class="project-status status-prototype">Prototype · separate build</span>
+                <h3>PDF Q&amp;A · CLI prototype</h3>
+                <p>A command-line prototype for semantic question answering over a PDF.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Python</span><span class="tag">PyMuPDF</span><span class="tag">ChromaDB</span></div>
+                <details><summary>Project details</summary><p>This standalone version loads a PDF, chunks the text and searches embeddings. It is not a duplicate of the separate PDF web app and does not have a browser interface.</p><figure class="project-demo"><a href="project-images/pdf-prototype-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/pdf-prototype-running.png" loading="lazy" alt="Actual local CLI output · synthetic PDF, simulated model" width="1280" height="690"></a><figcaption>Actual local CLI output · synthetic PDF, simulated model</figcaption></figure></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="shopify">
+            <img class="project-cover" loading="lazy" width="1280" height="690" src="project-images/shopify-running.png" alt="Actual local CLI output · synthetic FAQ, simulated model">
+            <div class="capture-label">Actual local CLI output · synthetic FAQ, simulated model</div>
+            <div class="project-content">
+                <span class="project-status status-prototype">Prototype · live demo unverified</span>
+                <h3>Shopify FAQ Bot</h3>
+                <p>A prototype that answers questions using a store catalog and FAQ.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Python</span><span class="tag">Shopify catalog</span><span class="tag">FAQ</span></div>
+                <details><summary>Project details</summary><p>The local scripts turn catalog information into FAQ material and use that content for the bot. A live store integration and hosted demo have not been verified.</p><figure class="project-demo"><a href="project-images/shopify-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/shopify-running.png" loading="lazy" alt="Actual local CLI output · synthetic FAQ, simulated model" width="1280" height="690"></a><figcaption>Actual local CLI output · synthetic FAQ, simulated model</figcaption></figure></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="roaster">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/roaster-running.png" alt="Running AI Roaster UI · example content">
+            <div class="capture-label">Running AI Roaster UI · example content</div>
+            <div class="project-content">
+                <span class="project-status status-built">Built · integrations unverified</span>
+                <h3>AI Roaster</h3>
+                <p>A playful AI-writing app with chat, profiles and a history interface.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">AI chat</span></div>
+                <details><summary>Project details</summary><p>The code includes generation, account and payment routes. The old frontend docs describe mock flows; live model, account and checkout behavior were not verified.</p><figure class="project-demo"><a href="project-images/roaster-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/roaster-running.png" loading="lazy" alt="Running AI Roaster UI · example content" width="1280" height="780"></a><figcaption>Running AI Roaster UI · example content</figcaption></figure></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="whatsapp">
+            <img class="project-cover" loading="lazy" width="670" height="320" src="project-images/whatsapp.svg" alt="WhatsApp CV Sender workflow: CSV rows → Prepare form → Attach CV">
+            <div class="capture-label">Workflow illustration · live messaging not run</div>
+            <div class="project-content">
+                <span class="project-status status-built">Local automation · not run</span>
+                <h3>WhatsApp CV Sender</h3>
+                <p>A desktop workflow for preparing CV outreach from a CSV.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Python</span><span class="tag">Playwright</span><span class="tag">CSV</span></div>
+                <details><summary>Project details</summary><p>The script uses browser automation and local files. No messages were sent in this review, and the portfolio does not include personal contacts, actual chats or uploaded documents.</p></details>
+                
+            </div>
+        </article>
+        <article class="project-card glass-card" id="supoclip">
+            <img class="project-cover" loading="lazy" width="1280" height="780" src="project-images/supoclip-running.png" alt="Running upstream SupoClip UI · local preview">
+            <div class="capture-label">Running upstream SupoClip UI · local preview</div>
+            <div class="project-content">
+                <span class="project-status status-prototype">Open-source checkout</span>
+                <h3>SupoClip</h3>
+                <p>An open-source video tool that turns long recordings into captioned clips.</p>
+                <div class="tags" aria-label="Technologies"><span class="tag">Next.js</span><span class="tag">Python</span><span class="tag">Video processing</span></div>
+                <details><summary>Project details</summary><p>This folder is a checkout of the upstream SupoClip project, included separately from original work. Personal contributions to this copy were not verified.</p><figure class="project-demo"><a href="project-images/supoclip-running.png" aria-label="Open full-size project capture" target="_blank" rel="noopener noreferrer"><img src="project-images/supoclip-running.png" loading="lazy" alt="Running upstream SupoClip UI · local preview" width="1280" height="780"></a><figcaption>Running upstream SupoClip UI · local preview</figcaption></figure></details>
+                <a class="project-link" href="https://github.com/FujiwaraChoki/supoclip" target="_blank" rel="noopener noreferrer">Upstream repository <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact glass-card">
+            <h2 class="section-title">Let's Connect</h2>
+            <p>I’m open to discussing AI engineering, Python backend work and collaboration.</p>
+            <a href="https://github.com/syedomar9000-sys" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Find Me on GitHub</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Syed Omar Maqsood. Project illustrations and sample screenshots use no live customer data.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

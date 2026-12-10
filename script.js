@@ -1,0 +1,1 @@
+/* Native section navigation and details require no JavaScript. */
