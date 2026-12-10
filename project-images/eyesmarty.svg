@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 320" role="img">
+    <title>EyeSmarty Chatbot workflow illustration</title>
+    <defs><linearGradient id="bg"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#14293b"/></linearGradient>
+      <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#82e8a2" stroke-opacity=".12"/></pattern></defs>
+    <rect width="670" height="320" fill="url(#bg)"/><rect width="670" height="320" fill="url(#grid)"/>
+    <path d="M57 47h26 M57 279h556 M223 197h29 M418 197h29" fill="none" stroke="#82e8a2" stroke-opacity=".75"/>
+    <text x="94" y="52" font-family="monospace" font-size="13" fill="#82e8a2" letter-spacing="2">PROJECT 06 / AI AGENTS</text>
+    <text x="57" y="110" font-family="system-ui" font-weight="700" font-size="35" fill="#f4f9ff">EyeSmarty Chatbot</text>
+    
+      <rect x="57" y="150" width="166" height="96" rx="14" fill="#0f1c2a" stroke="#82e8a2" stroke-opacity=".42"/>
+      <circle cx="80" cy="176" r="5" fill="#82e8a2"/>
+      <text x="96" y="181" font-size="13" fill="#82e8a2" font-family="monospace">01</text>
+      <text x="71" y="218" font-size="16" fill="#ecf6ff" font-family="system-ui">User request</text>
+      <rect x="252" y="150" width="166" height="96" rx="14" fill="#0f1c2a" stroke="#82e8a2" stroke-opacity=".42"/>
+      <circle cx="275" cy="176" r="5" fill="#82e8a2"/>
+      <text x="291" y="181" font-size="13" fill="#82e8a2" font-family="monospace">02</text>
+      <text x="266" y="218" font-size="16" fill="#ecf6ff" font-family="system-ui">Product tools</text>
+      <rect x="447" y="150" width="166" height="96" rx="14" fill="#0f1c2a" stroke="#82e8a2" stroke-opacity=".42"/>
+      <circle cx="470" cy="176" r="5" fill="#82e8a2"/>
+      <text x="486" y="181" font-size="13" fill="#82e8a2" font-family="monospace">03</text>
+      <text x="461" y="218" font-size="16" fill="#ecf6ff" font-family="system-ui">Summary</text>
+    </svg>
